@@ -67,8 +67,8 @@ graph TB
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/yourusername/financial-ai-assistant.git
-   cd financial-ai-assistant
+   git clone https://github.com/akshayaaa10/Financial-AI-Assistant.git
+   cd Financial-AI-Assistant
    ```
 
 2. **Run Quick Setup** (Windows)
@@ -299,7 +299,7 @@ app.run(port=7777)  # Use any available port
 
 We welcome contributions! Here's how you can help:
 
-1. ** Bug Reports** - Found an issue? [Open an issue](https://github.com/yourusername/financial-ai-assistant/issues)
+1. ** Bug Reports** - Found an issue? [Open an issue](https://github.com/akshayaaa10/Financial-AI-Assistant/issues)
 2. ** Feature Requests** - Have an idea? We'd love to hear it!
 3. ** Code Contributions** - Fork, improve, and submit a PR
 4. ** Documentation** - Help improve our docs
@@ -307,8 +307,8 @@ We welcome contributions! Here's how you can help:
 ### **Development Setup**
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/financial-ai-assistant.git
-cd financial-ai-assistant
+git clone https://github.com/akshayaaa10/Financial-AI-Assistant.git
+cd Financial-AI-Assistant
 
 # Create development environment
 python -m venv dev_env
@@ -339,10 +339,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ##  **Support**
 
-- ** Documentation** - [Wiki](https://github.com/yourusername/financial-ai-assistant/wiki)
-- ** Issues** - [GitHub Issues](https://github.com/yourusername/financial-ai-assistant/issues)
-- ** Discussions** - [GitHub Discussions](https://github.com/yourusername/financial-ai-assistant/discussions)
-- ** Email** - support@financial-ai-assistant.com
+- ** Issues** - [GitHub Issues](https://github.com/akshayaaa10/Financial-AI-Assistant/issues)
 
 ##  **Roadmap**
 
@@ -401,6 +398,6 @@ quick_start.bat
 
 ** Star this repository if it helped you! **
 
-[ **Get Started**](quick_start.bat) | [ **Documentation**](https://github.com/yourusername/financial-ai-assistant/wiki) | [ **Report Bug**](https://github.com/yourusername/financial-ai-assistant/issues) | [ **Request Feature**](https://github.com/yourusername/financial-ai-assistant/issues)
+[ **Get Started**](quick_start.bat) | [ **Documentation**](#financial-ai-assistant) | [ **Report Bug**](https://github.com/akshayaaa10/Financial-AI-Assistant/issues) | [ **Request Feature**](https://github.com/akshayaaa10/Financial-AI-Assistant/issues)
 
 </div>
